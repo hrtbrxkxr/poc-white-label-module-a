@@ -1,0 +1,29 @@
+{
+  "name": "@platform/module-a-bff",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 4001",
+    "build": "next build",
+    "start": "next start --port 4001",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit",
+    "test": "vitest run",
+    "test:unit": "vitest run tests/unit",
+    "test:integration": "vitest run tests/integration",
+    "clean": "rm -rf .next"
+  },
+  "dependencies": {
+    "@platform/auth-sdk": "workspace:*",
+    "@platform/backend-sdk": "workspace:*",
+    "@platform/bff-core": "workspace:*",
+    "@platform/shared-utils": "workspace:*",
+    "next": "^15.1.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  }
+}
